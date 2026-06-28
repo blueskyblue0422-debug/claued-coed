@@ -74,3 +74,17 @@
 - **キーボード**：EPOMAKER Aula F75
 - **マウス**：ロジクール（Logitech）G304
 - **パソコン名**：DESKTOP-130950305
+
+### パソコン・Claude Code 環境
+
+- パソコンは **Windows**（PowerShell を使う。ユーザー名は `user`）
+- **Node.js（node）と npm はインストール済み**
+- **Claude Code はインストール済み**（npm で入れた。バージョン 2.1.195）
+- ⚠️ ハマったこと：PowerShell で `claude` を打つと「スクリプトの実行が無効」エラーが出た
+  - 原因：PowerShell の「実行ポリシー」が `.ps1` ファイルをブロックしていた
+  - 直し方①：`claude` の代わりに **`claude.cmd`** と打つ（`.cmd` を付ける）と動く
+  - 直し方②：実行ポリシーを `RemoteSigned`（自分のアカウントだけ）に変える設定済み。
+    新しい PowerShell の窓を開けば有効になる
+- やりたいこと：**Claude Code をブラウザ（claude.ai/code）で使う**
+  - `/web-setup` コマンドで、自分のターミナルとブラウザをつなぐ
+  - ※ この接続コマンドは「本人の承認」が必要なので、Claude が代わりに実行はできない
