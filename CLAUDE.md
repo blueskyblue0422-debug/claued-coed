@@ -93,3 +93,10 @@
 
 - **アトピー（アトピー性皮膚炎）**がある
 - スキンケアに **DERMA-E（ダーマイー）のクリーム** を使っている
+
+### Apple 関係
+
+- **iPhone か iPad を持っている**（Apple ID あり）
+- やりたいこと：**Apple のパスワードを Windows で使う**
+  - 方法：Microsoft Store から **「iCloud」アプリ**を入れて、Apple ID でサインイン →「パスワード」をオン
+  - ブラウザ用に **「iCloud Passwords」拡張機能**も入れると、自動入力ができて便利
