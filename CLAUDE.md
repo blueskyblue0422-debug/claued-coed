@@ -100,6 +100,7 @@
 - **Apple のパスワードを Windows で使う → ✅ 設定できた！**
   - 方法：Microsoft Store から **「iCloud」アプリ**を入れて、Apple ID でサインイン →「パスワードとキーチェーン」をオン
   - ブラウザ用に **「iCloud Passwords」拡張機能**も入れると、自動入力ができて便利
+- 使っているブラウザは **Comet（コメット）**（Perplexity 製、Chromium ベース＝Chrome の拡張機能が使える）
   - ⚠️ ハマったこと＆直し方（順番にやった）：
     1. 「Windows Hello が設定されていません」→ サインインオプションで **PIN（Windows Hello）** を設定
     2. パソコンのアカウントのパスワードがわからなかった → 自分で**新しく作った**
